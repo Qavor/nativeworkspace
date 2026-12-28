@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Native Workspace</title>
-<meta name="description" content="A place on your own computer for thinking and for working with AI agents. In development.">
+<meta name="description" content="One place on your own computer for working with AI agents: open them side by side, let them work together, and hand work from one to another. In development, for Linux.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://nativeworkspace.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='1' y='1' width='62' height='62' rx='13' fill='%23181b1c' stroke='%233c4445' stroke-width='2'/%3E%3Cpath d='M17 51V13M17 32.5a15 15 0 0 1 30 0V51' fill='none' stroke='%238accc2' stroke-width='9'/%3E%3Ccircle cx='32' cy='46' r='5' fill='%234b958b'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='1' y='1' width='62' height='62' rx='13' fill='%23181b1c' stroke='%233c4445' stroke-width='2'/%3E%3Cpath d='M14.6 53V10.4M14.6 32.4a17.4 17.4 0 0 1 34.8 0V53' fill='none' stroke='%238accc2' stroke-width='11.2'/%3E%3C/svg%3E">
 <style>
 :root {
   color-scheme: light dark;
-  --paper: #f4eddd; --ink: #2a2722; --soft: #625c50; --line: #dad0ba; --bar: #1f5c57; --dot: #7fa79b;
+  --paper: #f4eddd; --ink: #2a2722; --soft: #625c50; --line: #dad0ba; --bar: #1f5c57;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #181b1c; --ink: #e6e3da; --soft: #9ea4a5; --line: #343a3b; --bar: #8accc2; --dot: #4b958b; }
+  :root { --paper: #181b1c; --ink: #e6e3da; --soft: #9ea4a5; --line: #343a3b; --bar: #8accc2; }
 }
 * { box-sizing: border-box; margin: 0; }
 body {
@@ -24,37 +24,25 @@ body {
   background: var(--paper); color: var(--ink);
   font: clamp(1.125rem, .9rem + .3vw, 1.6rem)/1.6 "Fira Sans", "Source Sans 3", Cantarell, system-ui, sans-serif;
 }
-main {
-  display: grid; align-items: center; gap: clamp(36px, 7vw, 140px);
-  grid-template-columns: minmax(0, 1fr) clamp(200px, 28vw, 760px);
-  width: 100%; max-width: calc(800px + 45%); margin: 0 auto;
-}
-svg { display: block; width: 100%; height: auto; }
-h1 {
-  font: 500 clamp(2.6rem, 1.6rem + 3.6vw, 8.5rem)/1.04 "Source Serif 4", "Noto Serif", Charter, Georgia, serif;
-  letter-spacing: -.02em; text-wrap: balance;
-}
+main { align-self: center; width: 100%; max-width: 720px; margin: 0 auto; }
+h1 { line-height: 0; }
+svg { display: block; width: clamp(230px, 58%, 420px); height: auto; fill: var(--ink); }
+svg .green { fill: none; stroke: var(--bar); }
+svg .round { fill: none; stroke: var(--ink); }
 p { max-width: 34em; }
-.lead { margin-top: 1.1em; font-size: 1.25em; line-height: 1.45; text-wrap: balance; }
+.lead { margin-top: 1.5em; font-size: 1.25em; line-height: 1.45; text-wrap: balance; }
 .more { margin-top: 1.1em; color: var(--soft); }
 footer {
-  width: 100%; max-width: calc(800px + 45%); margin: clamp(32px, 5vw, 64px) auto 0; padding-top: 16px;
+  width: 100%; max-width: 720px; margin: clamp(32px, 5vw, 64px) auto 0; padding-top: 16px;
   border-top: 1px solid var(--line); color: var(--soft); font-size: .9em;
-}
-@media (max-width: 760px) {
-  main { grid-template-columns: 1fr; align-content: center; }
-  svg { width: 104px; grid-row: 1; }
 }
 </style>
 </head>
 <body>
 <main>
-  <div>
-    <h1>Native Workspace</h1>
-    <p class="lead">A place on your own computer for thinking and for working with AI agents.</p>
-    <p class="more">Agents work in windows of their own. What you write, decide and find out is kept on your machine, where you can find it again.</p>
-  </div>
-  <svg viewBox="12.5 13 39 38" aria-hidden="true"><path d="M17 51V13M17 32.5a15 15 0 0 1 30 0V51" fill="none" stroke="var(--bar)" stroke-width="9"/><circle cx="32" cy="46" r="5" fill="var(--dot)"/></svg>
+  <h1><svg viewBox="93 238 1823 198" role="img" aria-label="Native Workspace"><path class="green" stroke-width="36" d="M112 394V256.5M112 327.5a56 56 0 0 1 112 0V394"/><path class="green" stroke-width="34.5" d="M827.5 256.5V333a45.6 45.6 0 0 0 91.2 0V256.5M918.7 333a45.6 45.6 0 0 0 91.2 0V256.5"/><path class="round" stroke-width="24.6" d="M278.2 340.7a42.3 42.3 0 1 0 84.6 0a42.3 42.3 0 1 0-84.6 0M1051.2 340.7a42.3 42.3 0 1 0 84.6 0a42.3 42.3 0 1 0-84.6 0M1466.5 340.7a42.3 42.3 0 1 0 84.6 0a42.3 42.3 0 1 0-84.6 0M1591 340.7a42.3 42.3 0 1 0 84.6 0a42.3 42.3 0 1 0-84.6 0M1792.9 313a42.3 42.3 0 1 0 0 55.4"/><path fill-rule="evenodd" d="M353.5 288H378.5V393H353.5ZM414 257.5H441V288H470.5V309.5H441V357C441 366 446 371.5 454 371.5C459 371.5 463 370 466.5 367.8L474 387.5C467 392.5 458 395.3 449 395.3C427 395.3 414 382 414 360V309.5H394V288H414ZM493.5 288H519.5V393H493.5ZM492 255a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0-33 0ZM531.5 288H559.5L590 357.5L620 288H647L602.5 393H577.5ZM678.5 348C681 361 692 371.5 707 371.5C718 371.5 727 367.5 734.5 360L752 376.5C740 389 726 395.3 706.5 395.3C674.5 395.3 651 371.5 651 340.5C651 309.5 674.5 286 705.5 286C736 286 759.5 309 759.5 341C759.5 343.5 759.3 346 759 348ZM679 330H732C729 316.5 719 309.5 705.5 309.5C692 309.5 682 317 679 330ZM1166.5 288H1191.5V303C1199 292 1211 286.5 1229 287V311C1205 310.5 1191.5 322 1191.5 345V393H1166.5ZM1246.5 240H1271.5V328L1307.5 288H1340L1298 335.5L1343.5 393H1313L1271.5 344V393H1246.5ZM1432.5 298L1423.5 316.5C1415 311.5 1405 308.5 1395 308.5C1383 308.5 1377 312 1377 318C1377 323.5 1382 325.5 1391 327.5L1408 331.5C1427 336 1436 344.5 1436 360.5C1436 382 1419 395.3 1393 395.3C1377 395.3 1361 390 1350.5 381.5L1361 362.5C1370 369.5 1382 374 1394 374C1406 374 1411.5 370 1411.5 363.5C1411.5 358 1407 356 1398 354L1381 350.5C1361 346 1352 336.5 1352 320C1352 300 1368 286.2 1393 286.2C1408 286.2 1422 290 1432.5 298ZM1453.5 288H1478.5V435.5H1453.5ZM1664 288H1688.5V393H1664ZM1834.1 348C1836.6 361 1847.6 371.5 1862.6 371.5C1873.6 371.5 1882.6 367.5 1890.1 360L1907.6 376.5C1895.6 389 1881.6 395.3 1862.1 395.3C1830.1 395.3 1806.6 371.5 1806.6 340.5C1806.6 309.5 1830.1 286 1861.1 286C1891.6 286 1915.1 309 1915.1 341C1915.1 343.5 1914.9 346 1914.6 348ZM1834.6 330H1887.6C1884.6 316.5 1874.6 309.5 1861.1 309.5C1847.6 309.5 1837.6 317 1834.6 330Z"/></svg></h1>
+  <p class="lead">One place on your own computer for working with AI agents.</p>
+  <p class="more">Open agents such as Claude Code, Codex and Grok side by side, let them work together on a project, and hand work from one to another. Your projects, notes and decisions are kept on your computer, where you can find them again.</p>
 </main>
 <footer>In development, for Linux. There is nothing to download yet.</footer>
 </body>
